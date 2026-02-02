@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tilt Ducks - Where Waterfowl Meet Workflow</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #eee;
+            min-height: 100vh;
+        }
+        .header {
+            background: linear-gradient(90deg, #f39c12, #e74c3c);
+            padding: 2rem;
+            text-align: center;
+        }
+        .header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+        .header .tagline {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        .duck-hero {
+            font-size: 8rem;
+            animation: waddle 1s ease-in-out infinite;
+            display: inline-block;
+        }
+        @keyframes waddle {
+            0%, 100% { transform: rotate(-5deg); }
+            50% { transform: rotate(5deg); }
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .section {
+            background: rgba(255,255,255,0.05);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+        .section h2 {
+            color: #f39c12;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #f39c12;
+            padding-bottom: 0.5rem;
+        }
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        .duck-card {
+            background: rgba(255,255,255,0.1);
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .duck-card:hover {
+            transform: translateY(-5px);
+        }
+        .duck-card .emoji {
+            font-size: 4rem;
+        }
+        .duck-card h3 {
+            margin: 0.5rem 0;
+            color: #3498db;
+        }
+        .duck-card .title {
+            font-size: 0.85rem;
+            color: #f39c12;
+            margin-bottom: 0.5rem;
+        }
+        .values-list {
+            list-style: none;
+        }
+        .values-list li {
+            padding: 1rem;
+            margin: 0.5rem 0;
+            background: rgba(255,255,255,0.05);
+            border-radius: 8px;
+            border-left: 4px solid #f39c12;
+        }
+        .values-list li strong {
+            color: #3498db;
+        }
+        .testimonial {
+            font-style: italic;
+            padding: 1rem;
+            background: rgba(243, 156, 18, 0.1);
+            border-radius: 8px;
+            margin: 1rem 0;
+        }
+        .testimonial::before {
+            content: '"';
+            font-size: 3rem;
+            color: #f39c12;
+            line-height: 0;
+            vertical-align: -0.5rem;
+        }
+        .benefits {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+        .benefit {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem;
+            background: rgba(255,255,255,0.05);
+            border-radius: 8px;
+        }
+        .benefit .icon {
+            font-size: 2rem;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            opacity: 0.7;
+        }
+        .quack-button {
+            background: linear-gradient(90deg, #f39c12, #e74c3c);
+            border: none;
+            color: white;
+            padding: 1rem 2rem;
+            font-size: 1.2rem;
+            border-radius: 50px;
+            cursor: pointer;
+            margin-top: 1rem;
+            transition: transform 0.2s;
+        }
+        .quack-button:hover {
+            transform: scale(1.05);
+        }
+        #quack-output {
+            margin-top: 1rem;
+            font-size: 1.5rem;
+            min-height: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="duck-hero">🦆</div>
+        <h1>Tilt Ducks</h1>
+        <p class="tagline">Where Waterfowl Meet Workflow™</p>
+    </header>
+
+    <div class="container">
+        <section class="section">
+            <h2>About Us</h2>
+            <p>Founded in 2019 when a mallard accidentally walked into a standup meeting and refused to leave, <strong>Tilt</strong> has become the industry leader in duck-powered enterprise solutions.</p>
+            <p style="margin-top: 1rem;">We firmly believe that if it walks like a duck, quacks like a duck, and writes clean code like a duck... it's probably one of our senior engineers.</p>
+        </section>
+
+        <section class="section">
+            <h2>Meet the Flock</h2>
+            <div class="team-grid">
+                <div class="duck-card">
+                    <div class="emoji">🦆</div>
+                    <h3>Quackson Miller</h3>
+                    <div class="title">Chief Executive Fowl (CEF)</div>
+                    <p>15 years of pond management experience</p>
+                </div>
+                <div class="duck-card">
+                    <div class="emoji">🐤</div>
+                    <h3>Duckie Stevens</h3>
+                    <div class="title">VP of Breadcrumb Acquisition</div>
+                    <p>Formerly at Pond & Company</p>
+                </div>
+                <div class="duck-card">
+                    <div class="emoji">🦢</div>
+                    <h3>Sir Honks-a-Lot</h3>
+                    <div class="title">Distinguished Engineer</div>
+                    <p>Claims to be a duck. We don't ask questions.</p>
+                </div>
+                <div class="duck-card">
+                    <div class="emoji">🥚</div>
+                    <h3>TBD</h3>
+                    <div class="title">Junior Developer (Hatching)</div>
+                    <p>ETA: 28 days</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Our Core Values</h2>
+            <ul class="values-list">
+                <li><strong>Stay in Formation:</strong> Like a V-formation, we support those in front and make room for those behind. Except Gary. Gary flies wherever he wants.</li>
+                <li><strong>Water Off Your Back:</strong> We don't let criticism stick. We're also naturally waterproof, which helps.</li>
+                <li><strong>Quack Early, Quack Often:</strong> Communication is key. If you see something, quack something.</li>
+                <li><strong>Always Be Migrating:</strong> To the cloud. Always migrating to the cloud. It's a whole thing.</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>What Our Clients Say</h2>
+            <div class="testimonial">
+                Quack quack quack quack. Quack quack quack quack quack quack.
+                <br><strong>- Anonymous Duck, Fortune 500 Company</strong>
+            </div>
+            <div class="testimonial">
+                I hired Tilt to fix our database issues. A duck showed up, stared at my computer for 3 hours, ate my lunch, and left. Somehow everything works now. 5 stars.
+                <br><strong>- Confused but Satisfied Customer</strong>
+            </div>
+            <div class="testimonial">
+                They said they'd 'get all their ducks in a row.' I thought it was a metaphor. It was not.
+                <br><strong>- Project Manager, Still Processing</strong>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Employee Benefits</h2>
+            <div class="benefits">
+                <div class="benefit">
+                    <span class="icon">🍞</span>
+                    <span>Unlimited bread (sourdough on Fridays)</span>
+                </div>
+                <div class="benefit">
+                    <span class="icon">🏊</span>
+                    <span>On-site pond with diving board</span>
+                </div>
+                <div class="benefit">
+                    <span class="icon">✈️</span>
+                    <span>Free migration travel (seasonal)</span>
+                </div>
+                <div class="benefit">
+                    <span class="icon">🏥</span>
+                    <span>Full beak and feather coverage</span>
+                </div>
+                <div class="benefit">
+                    <span class="icon">👶</span>
+                    <span>Generous egg-laying leave</span>
+                </div>
+                <div class="benefit">
+                    <span class="icon">🦊</span>
+                    <span>Predator-free workspace guarantee</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="text-align: center;">
+            <h2>Join the Flock</h2>
+            <p>Think you have what it takes? Our interview process is simple:</p>
+            <ol style="text-align: left; max-width: 400px; margin: 1rem auto;">
+                <li>Swim test (must float)</li>
+                <li>Quacking assessment (volume and clarity)</li>
+                <li>Bread identification quiz</li>
+                <li>Culture fit: Are you actually a duck?</li>
+            </ol>
+            <button class="quack-button" onclick="quack()">Apply Now (Quack)</button>
+            <div id="quack-output"></div>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2024 Tilt Ducks Inc. All rights reserved. 🦆</p>
+        <p style="margin-top: 0.5rem; font-size: 0.8rem;">Disclaimer: No actual ducks were harmed in the making of this company. Several were promoted.</p>
+    </footer>
+
+    <script>
+        const quacks = [
+            "QUACK! 🦆 Application received!",
+            "Quack quack! 📋 We'll be in touch (via quacking)",
+            "QUAAAACK! 🎉 You seem overqualified. Are you a goose?",
+            "Quack? 🤔 Please submit 3 references (must be waterfowl)",
+            "QUACK QUACK QUACK! 🚨 Too enthusiastic. Try again with less energy.",
+            "quack. 😴 HR is napping. Leave bread by the pond.",
+        ];
+
+        function quack() {
+            const output = document.getElementById('quack-output');
+            const randomQuack = quacks[Math.floor(Math.random() * quacks.length)];
+            output.textContent = randomQuack;
+
+            // Play a quack sound effect (text-based since we can't include audio)
+            output.style.transform = 'scale(1.1)';
+            setTimeout(() => output.style.transform = 'scale(1)', 200);
+        }
+    </script>
+</body>
+</html>
